@@ -9,6 +9,7 @@ index.html     page d'accueil (onglets des déclinaisons, formulaire de démo)
 garage/ ferme/ copropriete/ immobilier/ vr/   une page par déclinaison (référencement)
 prix/          prix de chaque déclinaison, options, mise en route offerte
 comparaison/   kontrolshop face à Gem-car, Sage 50 et Odoo (coût sur 3 ans, fonctions)
+en/            version anglaise : même structure, adresses en anglais (voir plus bas)
 styles.css     style commun à toutes les pages
 img/           logos métal des déclinaisons (WebP), logo, icônes
 robots.txt, sitemap.xml
@@ -44,8 +45,30 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
 - **Logos** : générés depuis `public/marque/kontrolshop-metal-<secteur>.png`
   du dépôt `sgwebsite` :
   `convert … -resize 820x -strip -quality 82 img/metal-<secteur>.webp`.
+- **Version anglaise** (`en/`) : chaque page française a sa traduction, et
+  chaque modification de texte se fait **dans les deux langues**.
+
+  | Français | Anglais |
+  |---|---|
+  | `/` | `/en/` |
+  | `/garage/` | `/en/garage/` |
+  | `/ferme/` | `/en/farm/` |
+  | `/copropriete/` | `/en/condo/` |
+  | `/immobilier/` | `/en/real-estate/` |
+  | `/vr/` | `/en/rv/` |
+  | `/prix/` | `/en/pricing/` |
+  | `/comparaison/` | `/en/comparison/` |
+
+  Les deux versions se pointent l'une l'autre : balises
+  `<link rel="alternate" hreflang=…>` dans `<head>`, bouton **EN / FR** de
+  l'en-tête et lien du pied de page. Une nouvelle page s'ajoute dans les deux
+  langues, avec ces liens, et dans `sitemap.xml` (deux entrées, avec leurs
+  `xhtml:link`). Démo présélectionnée en anglais :
+  `/en/?sector=garage|farm|condo|real-estate|premium#contact`. Le logiciel
+  lui-même est en français : la FAQ de `/en/` le dit, à changer si une
+  version anglaise de l'interface arrive.
 - **Courriel de contact** : `info@kontrolshop.com` (4 endroits dans
-  `index.html`). Le formulaire ouvre le logiciel de courriel du visiteur,
+  `index.html` et autant dans `en/index.html`). Le formulaire ouvre le logiciel de courriel du visiteur,
   déjà rempli — pas de serveur à entretenir.
 
 ## Mise en ligne : hébergement WHC (cPanel)
