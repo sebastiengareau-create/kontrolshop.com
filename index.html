@@ -14,7 +14,7 @@
 <meta property="og:locale:alternate" content="en_CA">
 <meta property="og:site_name" content="kontrolshop">
 <meta property="og:title" content="kontrolshop — Tout est sous kontrol.">
-<meta property="og:description" content="Un logiciel de gestion québécois, cinq déclinaisons : Garage, Ferme, Copropriété, Immobilier et Premium (VR).">
+<meta property="og:description" content="Un logiciel de gestion québécois, cinq déclinaisons : Garage, Ferme, Copropriété, Immobilier et VR.">
 <meta property="og:image" content="https://www.kontrolshop.com/img/og-accueil.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -138,7 +138,7 @@
         <a class="puce" style="--c:var(--ferme)" href="#declinaisons" data-va="ferme"><i></i>Ferme</a>
         <a class="puce" style="--c:var(--copro)" href="#declinaisons" data-va="copropriete"><i></i>Copropriété</a>
         <a class="puce" style="--c:var(--immo)" href="#declinaisons" data-va="immobilier"><i></i>Immobilier</a>
-        <a class="puce" style="--c:var(--premium)" href="#declinaisons" data-va="premium"><i></i>Premium</a>
+        <a class="puce" style="--c:var(--premium)" href="#declinaisons" data-va="premium"><i></i>VR</a>
       </div>
     </div>
     <div class="hero-visuel">
@@ -167,7 +167,7 @@
       <button class="onglet" role="tab" id="t-ferme" aria-controls="p-ferme" aria-selected="false" tabindex="-1" style="--c:var(--ferme)"><i></i>Ferme</button>
       <button class="onglet" role="tab" id="t-copropriete" aria-controls="p-copropriete" aria-selected="false" tabindex="-1" style="--c:var(--copro)"><i></i>Copropriété</button>
       <button class="onglet" role="tab" id="t-immobilier" aria-controls="p-immobilier" aria-selected="false" tabindex="-1" style="--c:var(--immo)"><i></i>Immobilier</button>
-      <button class="onglet" role="tab" id="t-premium" aria-controls="p-premium" aria-selected="false" tabindex="-1" style="--c:var(--premium)"><i></i>Premium</button>
+      <button class="onglet" role="tab" id="t-premium" aria-controls="p-premium" aria-selected="false" tabindex="-1" style="--c:var(--premium)"><i></i>VR</button>
     </div>
 
     <article class="panneau" role="tabpanel" id="p-garage" aria-labelledby="t-garage" style="--c:var(--garage)">
@@ -247,7 +247,7 @@
       <div class="logo-secteur"><img src="img/metal-premium.webp" alt="kontrolshop VR" width="820" height="410" loading="lazy"></div>
       <div>
         <span class="pour">Véhicules récréatifs et commerces haut de gamme</span>
-        <h3>kontrolshop Premium</h3>
+        <h3>kontrolshop VR</h3>
         <p>Toute la force de la déclinaison Garage, avec les outils pour entretenir, préparer et vendre des véhicules récréatifs.</p>
         <ul class="liste">
           <li><b>Catalogue de VR</b> : marques et modèles de motorisés et de roulottes — classe A, B, C, sellette…</li>
@@ -257,7 +257,7 @@
           <li><b>Marge proposée automatiquement</b> sur chaque nouvelle pièce, selon votre politique de prix.</li>
         </ul>
         <div class="exemple"><strong>Exemple</strong>Un VR acheté 48&nbsp;000&nbsp;$ reçoit 2&nbsp;300&nbsp;$ de préparation à l'atelier. À la vente, kontrolshop connaît son vrai coûtant — 50&nbsp;300&nbsp;$ — et affiche le profit réel, sans calcul à la main.</div>
-        <a class="en-savoir" href="/vr/">Tout sur kontrolshop Premium (VR) →</a>
+        <a class="en-savoir" href="/vr/">Tout sur kontrolshop VR →</a>
       </div>
     </article>
 
@@ -429,7 +429,7 @@
             <option value="Ferme">Ferme</option>
             <option value="Copropriété">Copropriété</option>
             <option value="Immobilier">Immobilier</option>
-            <option value="Premium (VR)">Premium (VR)</option>
+            <option value="VR">VR</option>
             <option value="Autre">Autre</option>
           </select>
         </label>
@@ -456,7 +456,7 @@ document.getElementById("annee").textContent = new Date().getFullYear();
 // Onglets des déclinaisons (sans JavaScript, toutes les fiches s'affichent)
 const onglets = [...document.querySelectorAll('[role="tab"]')];
 const couleurs = { garage: "var(--garage)", ferme: "var(--ferme)", copropriete: "var(--copro)", immobilier: "var(--immo)", premium: "var(--premium)" };
-const libelles = { garage: "Garage", ferme: "Ferme", copropriete: "Copropriété", immobilier: "Immobilier", premium: "Premium (VR)" };
+const libelles = { garage: "Garage", ferme: "Ferme", copropriete: "Copropriété", immobilier: "Immobilier", premium: "VR" };
 function choisir(id, focus) {
   onglets.forEach(o => {
     const actif = o.id === "t-" + id;

@@ -40,12 +40,15 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
   la page, avec leurs sources. Les revérifier avant chaque modification de la
   page et mettre la date à jour : une publicité comparative doit être exacte.
 - **Démo présélectionnée** : `/?secteur=garage|ferme|copropriete|immobilier|premium#contact`.
+- **Nom de la déclinaison VR** : affichée « kontrolshop VR » (en anglais
+  « kontrolshop RV ») ; dans le code (variable `--premium`, `secteur=premium`,
+  `metal-premium`, onglet `t-premium`) elle garde son ancien nom `premium`.
 - **Couleurs des déclinaisons** : variables `--garage`, `--ferme`, `--copro`,
   `--premium` en haut de `styles.css` — garder celles de `lib/marque.js`.
 - **Logos** : générés depuis `public/marque/kontrolshop-metal-<secteur>.png`
   du dépôt `sgwebsite` :
   `convert … -resize 820x -strip -quality 82 img/metal-<secteur>.webp`.
-  Le logo Premium porte le mot **VR** (en anglais **RV**). Version anglaise :
+  Le logo de la déclinaison VR (`metal-premium`) porte le mot **VR** (en anglais **RV**). Version anglaise :
   `kontrolshop-metal-<secteur>-en.png` → `img/metal-<secteur>-en.webp`
   (FARM, CONDO, REAL ESTATE, RV ; GARAGE est le même logo dans les deux
   langues, `en/` utilise donc `metal-garage.webp`).

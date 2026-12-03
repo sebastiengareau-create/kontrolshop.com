@@ -14,7 +14,7 @@
 <meta property="og:locale:alternate" content="fr_CA">
 <meta property="og:site_name" content="kontrolshop">
 <meta property="og:title" content="kontrolshop — Everything under kontrol.">
-<meta property="og:description" content="One Québec-made management software, five editions: Garage, Farm, Condo, Real Estate and Premium (RV).">
+<meta property="og:description" content="One Québec-made management software, five editions: Garage, Farm, Condo, Real Estate and RV.">
 <meta property="og:image" content="https://www.kontrolshop.com/img/og-accueil-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -145,7 +145,7 @@
         <a class="puce" style="--c:var(--ferme)" href="#declinaisons" data-va="farm"><i></i>Farm</a>
         <a class="puce" style="--c:var(--copro)" href="#declinaisons" data-va="condo"><i></i>Condo</a>
         <a class="puce" style="--c:var(--immo)" href="#declinaisons" data-va="real-estate"><i></i>Real Estate</a>
-        <a class="puce" style="--c:var(--premium)" href="#declinaisons" data-va="premium"><i></i>Premium</a>
+        <a class="puce" style="--c:var(--premium)" href="#declinaisons" data-va="premium"><i></i>RV</a>
       </div>
     </div>
     <div class="hero-visuel">
@@ -174,7 +174,7 @@
       <button class="onglet" role="tab" id="t-farm" aria-controls="p-farm" aria-selected="false" tabindex="-1" style="--c:var(--ferme)"><i></i>Farm</button>
       <button class="onglet" role="tab" id="t-condo" aria-controls="p-condo" aria-selected="false" tabindex="-1" style="--c:var(--copro)"><i></i>Condo</button>
       <button class="onglet" role="tab" id="t-real-estate" aria-controls="p-real-estate" aria-selected="false" tabindex="-1" style="--c:var(--immo)"><i></i>Real Estate</button>
-      <button class="onglet" role="tab" id="t-premium" aria-controls="p-premium" aria-selected="false" tabindex="-1" style="--c:var(--premium)"><i></i>Premium</button>
+      <button class="onglet" role="tab" id="t-premium" aria-controls="p-premium" aria-selected="false" tabindex="-1" style="--c:var(--premium)"><i></i>RV</button>
     </div>
 
     <article class="panneau" role="tabpanel" id="p-garage" aria-labelledby="t-garage" style="--c:var(--garage)">
@@ -254,7 +254,7 @@
       <div class="logo-secteur"><img src="/img/metal-premium-en.webp" alt="kontrolshop RV" width="820" height="410" loading="lazy"></div>
       <div>
         <span class="pour">Recreational vehicles and high-end dealers</span>
-        <h3>kontrolshop Premium</h3>
+        <h3>kontrolshop RV</h3>
         <p>All the power of the Garage edition, plus the tools to service, prepare and sell recreational vehicles.</p>
         <ul class="liste">
           <li><b>RV catalogue</b>: makes and models of motorhomes and trailers — Class A, B, C, fifth wheel…</li>
@@ -264,7 +264,7 @@
           <li><b>Suggested markup</b> on every new part, based on your pricing policy.</li>
         </ul>
         <div class="exemple"><strong>Example</strong>An RV bought for $48,000 gets $2,300 of reconditioning in the shop. At the sale, kontrolshop knows its true cost — $50,300 — and shows the actual profit, no manual math.</div>
-        <a class="en-savoir" href="/en/rv/">All about kontrolshop Premium (RV) →</a>
+        <a class="en-savoir" href="/en/rv/">All about kontrolshop RV →</a>
       </div>
     </article>
 
@@ -440,7 +440,7 @@
             <option value="Farm">Farm</option>
             <option value="Condo">Condo</option>
             <option value="Real Estate">Real Estate</option>
-            <option value="Premium (RV)">Premium (RV)</option>
+            <option value="RV">RV</option>
             <option value="Other">Other</option>
           </select>
         </label>
@@ -467,7 +467,7 @@ document.getElementById("annee").textContent = new Date().getFullYear();
 // Edition tabs (without JavaScript, every panel is shown)
 const onglets = [...document.querySelectorAll('[role="tab"]')];
 const couleurs = { garage: "var(--garage)", farm: "var(--ferme)", condo: "var(--copro)", "real-estate": "var(--immo)", premium: "var(--premium)" };
-const libelles = { garage: "Garage", farm: "Farm", condo: "Condo", "real-estate": "Real Estate", premium: "Premium (RV)" };
+const libelles = { garage: "Garage", farm: "Farm", condo: "Condo", "real-estate": "Real Estate", premium: "RV" };
 function choisir(id, focus) {
   onglets.forEach(o => {
     const actif = o.id === "t-" + id;
