@@ -45,6 +45,17 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
 - **Logos** : générés depuis `public/marque/kontrolshop-metal-<secteur>.png`
   du dépôt `sgwebsite` :
   `convert … -resize 820x -strip -quality 82 img/metal-<secteur>.webp`.
+  Le logo Premium porte le mot **VR** (en anglais **RV**). Version anglaise :
+  `kontrolshop-metal-<secteur>-en.png` → `img/metal-<secteur>-en.webp`
+  (FARM, CONDO, REAL ESTATE, RV ; GARAGE est le même logo dans les deux
+  langues, `en/` utilise donc `metal-garage.webp`).
+- **Images de partage** (`img/og-*.jpg`, 1200×630) : le logo métal, 1040 px
+  de large, centré sur un dégradé radial
+  `convert -size 1200x630 radial-gradient:'#1d2431'-'#0f1217' \( logo.png -resize 1040x \) -gravity center -composite -strip -quality 84 og-….jpg`.
+  `og-accueil` : les logos Garage, Ferme, Copropriété et VR, 1100 px de large
+  chacun, posés à +0+0, +1140+0, +0+590 et +1140+590 sur 2240×1140, puis
+  réduits à 1120 px de large sur le même dégradé. Les pages de `en/` utilisent
+  les versions `og-*-en.jpg` (sauf `og-garage.jpg`, identique).
 - **Version anglaise** (`en/`) : chaque page française a sa traduction, et
   chaque modification de texte se fait **dans les deux langues**.
 
