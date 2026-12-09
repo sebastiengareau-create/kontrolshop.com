@@ -10,7 +10,7 @@ garage/ ferme/ copropriete/ immobilier/ vr/   une page par déclinaison (référ
 prix/          prix de chaque déclinaison, options, mise en route offerte
 comparaison/   kontrolshop face à Gem-car, Sage 50 et Odoo (coût sur 3 ans, fonctions),
                et fonctions Immobilier et Copropriété face à ImmoAdmin, MonParc,
-               Buildium, CondoAide, Kohabit et Condo Control
+               CondoAide et Kohabit (vérifiés sur leurs sites le 9 décembre 2026)
 en/            version anglaise : même structure, adresses en anglais (voir plus bas)
 styles.css     style commun à toutes les pages
 img/           logos métal des déclinaisons (WebP), logo, icônes
