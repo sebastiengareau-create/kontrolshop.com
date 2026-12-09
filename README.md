@@ -8,7 +8,9 @@ un peu de JavaScript, sans dépendance ni compilation). À part de l'appli
 index.html     page d'accueil (onglets des déclinaisons, formulaire de démo)
 garage/ ferme/ copropriete/ immobilier/ vr/   une page par déclinaison (référencement)
 prix/          prix de chaque déclinaison, options, mise en route offerte
-comparaison/   kontrolshop face à Gem-car, Sage 50 et Odoo (coût sur 3 ans, fonctions)
+comparaison/   kontrolshop face à Gem-car, Sage 50 et Odoo (coût sur 3 ans, fonctions),
+               et fonctions Immobilier et Copropriété face à ImmoAdmin, MonParc,
+               Buildium, CondoAide, Kohabit et Condo Control
 en/            version anglaise : même structure, adresses en anglais (voir plus bas)
 styles.css     style commun à toutes les pages
 img/           logos métal des déclinaisons (WebP), logo, icônes
@@ -39,6 +41,11 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
 - **Prix des concurrents** (`comparaison/`) : relevés à la date indiquée sur
   la page, avec leurs sources. Les revérifier avant chaque modification de la
   page et mettre la date à jour : une publicité comparative doit être exacte.
+  Dans les tableaux de fonctions, « — » = non mentionné dans les sources
+  trouvées (jamais « Non » sans source).
+- **Formule complète Copropriété et Immobilier** (`prix/`) : 50 % sous la
+  soumission écrite d'un concurrent pour un ensemble équivalent — un
+  engagement vérifiable, pas « 50 % de moins que toute la concurrence ».
 - **Démo présélectionnée** : `/?secteur=garage|ferme|copropriete|immobilier|premium#contact`.
 - **Nom de la déclinaison VR** : affichée « kontrolshop VR » (en anglais
   « kontrolshop RV ») ; dans le code (variable `--premium`, `secteur=premium`,

@@ -199,6 +199,12 @@ textarea{min-height:96px;resize:vertical}
 .tarif .montant b{display:block;font-size:2.2rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .tarif .montant span{color:var(--doux);font-size:.88rem}
 .tarif .montant b.sur-demande{font-size:1.7rem}
+.tarif .montant span:first-child:not(:last-child){display:block}
+.formule-complete{margin-top:20px;background:var(--carte);border:1px solid var(--ligne);border-left:3px solid var(--accent);border-radius:var(--rayon);padding:20px 24px}
+.formule-complete h3{margin:0 0 .4em;font-size:1.15rem}
+.formule-complete p{margin:0 0 .6em;color:var(--doux)}
+.formule-complete b{color:var(--texte)}
+.comp td.na{color:var(--pale)}
 .tarif .liste{font-size:.92rem;color:var(--doux);margin:1.3em 0 1.5em;gap:10px}
 .tarif .btn{justify-content:center;margin-top:auto}
 .tarif .en-savoir{justify-content:center;font-size:.92rem}
