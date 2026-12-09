@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rental property management software in Québec | kontrolshop Real Estate</title>
-<meta name="description" content="Rental management software for building owners in Québec: leases and renewals following TAL deadlines, rent and arrears, PDF notices, RL-31 slips, return per building and a tenant portal.">
+<meta name="description" content="Rental management software for building owners in Québec: rent and arrears, renewals and rent increases per the TAL, official lease and e-signature, re-renting, move-in reports, RL-31 slips and a tenant space.">
 <link rel="canonical" href="https://www.kontrolshop.com/en/real-estate/">
 <link rel="alternate" hreflang="fr-CA" href="https://www.kontrolshop.com/immobilier/">
 <link rel="alternate" hreflang="en-CA" href="https://www.kontrolshop.com/en/real-estate/">
@@ -14,7 +14,7 @@
 <meta property="og:locale:alternate" content="fr_CA">
 <meta property="og:site_name" content="kontrolshop">
 <meta property="og:title" content="Rental property management software in Québec | kontrolshop Real Estate">
-<meta property="og:description" content="Rental management software for building owners in Québec: leases and renewals following TAL deadlines, rent and arrears, PDF notices, RL-31 slips, return per building and a tenant portal.">
+<meta property="og:description" content="Rental management software for building owners in Québec: rent and arrears, renewals and rent increases per the TAL, official lease and e-signature, re-renting, move-in reports, RL-31 slips and a tenant space.">
 <meta property="og:image" content="https://www.kontrolshop.com/img/og-immobilier-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <link rel="icon" href="/img/icone.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css?v=2026-12-01">
-<style>:root{--accent:var(--immo)}</style>
+<style>:root{--accent:var(--immo)}.etapes::before{background:var(--immo)}.journee .conteneur{align-items:start}</style>
 <script type="application/ld+json">
 [
  {
@@ -54,7 +54,7 @@
   "inLanguage": "fr-CA",
   "url": "https://www.kontrolshop.com/en/real-estate/",
   "image": "https://www.kontrolshop.com/img/og-immobilier-en.jpg",
-  "description": "Rental management software for building owners in Québec: leases and renewals following TAL deadlines, rent and arrears, PDF notices, RL-31 slips, return per building and a tenant portal.",
+  "description": "Rental management software for building owners in Québec: rent and arrears, renewals and rent increases per the TAL, official lease and e-signature, re-renting, move-in reports, RL-31 slips and a tenant space.",
   "publisher": {
    "@type": "Organization",
    "name": "kontrolshop",
@@ -78,7 +78,7 @@
     "name": "Does it replace the TAL lease?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "No. The lease remains the mandatory TAL form; kontrolshop helps you fill it out and keep track of it. Notices are letters with the wording required by the Civil Code of Québec."
+     "text": "No. The lease remains the mandatory form. kontrolshop prepares its data section by section for the TAL platform, side by side on screen, or fills it in on the form, then has it signed online. Notices are letters with the wording required by the Civil Code of Québec."
     }
    },
    {
@@ -86,7 +86,23 @@
     "name": "Can I try it before entering my buildings?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Yes. A complete demo portfolio (triplex, sixplex and mixed-use building, with leases at every stage) loads in one click, then is removed all at once."
+     "text": "Yes. A complete demo portfolio (triplex, sixplex and mixed-use building, with leases at every stage, a unit for rent and its applications) loads in one click, then is removed all at once."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can my tenants pay online?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes, with the Online payment option: the tenant pays their balance by card from their space, and the payment is posted to their account on its own with its receipt. Pre-authorized debits and post-dated cheques can also be posted on their own on the due date."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How does onboarding work?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "It is included: we install your app under your name, then enter with you the landlord profile, your buildings, units, tenants and leases. See the steps above."
     }
    }
   ]
@@ -119,10 +135,11 @@
       <nav class="fil" aria-label="Breadcrumb"><a href="/en/">Home</a> › kontrolshop Real Estate</nav>
       <span class="surtitre">kontrolshop Real Estate</span>
       <h1>Rental property management software<span class="sous">For owners of income properties</span></h1>
-      <p class="intro">From a triplex to a portfolio of buildings: your units, leases, rent and tenants in one place, with the deadlines of the Tribunal administratif du logement (TAL) calculated for you and the return of each building in plain sight.</p>
+      <p class="intro">From a triplex to a portfolio of buildings: your units, leases, rent and tenants in one place. The deadlines of the Tribunal administratif du logement (TAL) calculated for you, rent and reminders that take care of themselves, re-renting and e-signature — and the return of each building in plain sight.</p>
       <div class="actions">
         <a class="btn btn-plein" href="/en/?sector=real-estate#contact">Request a demo</a>
         <a class="btn btn-contour" href="#fonctions">See the features</a>
+        <a class="btn btn-contour" href="/en/real-estate/kontrolshop-real-estate.pdf" download>PDF fact sheet</a>
       </div>
     </div>
     <div class="hero-visuel">
@@ -138,49 +155,144 @@
     <div class="fonctions">
       <div class="fort">
         <div class="ico" aria-hidden="true">🏘️</div>
-        <h3>Buildings and units</h3>
-        <p>A record for every building (purchase, assessment, mortgage), its apartments and commercial spaces, vacant or rented.</p>
-      </div>
-      <div class="fort">
-        <div class="ico" aria-hidden="true">📝</div>
-        <h3>Leases and renewals</h3>
-        <p>Co-tenants, rent, included services and end date. TAL notice deadlines for lease changes are calculated, and the lease renews in one click.</p>
+        <h3>Illustrated dashboard</h3>
+        <p>Your buildings drawn on their street, one window per unit in the colour of its status: rent overdue, vacant, lease to watch, in good standing. Plus today's to-do list.</p>
       </div>
       <div class="fort">
         <div class="ico" aria-hidden="true">💵</div>
-        <h3>Rent and arrears</h3>
-        <p>Monthly rent generated for each lease, prorated for a partial month. Payments, arrears and a statement of account for each lease, always up to date.</p>
+        <h3>Rent, payments and receipts</h3>
+        <p>Rent posted on its own on the 1st, collected in a batch with one click, partial payments, receipt sent by email. Pre-authorized debits and post-dated cheques posted on the due date.</p>
       </div>
       <div class="fort">
-        <div class="ico" aria-hidden="true">📄</div>
-        <h3>PDF notices, sent by email</h3>
-        <p>Notice of lease modification, repossession or access, late-payment reminder, formal demand, inspection report and rent receipt, with the wording required by the Civil Code. Every sending is logged as proof.</p>
+        <div class="ico" aria-hidden="true">⏰</div>
+        <h3>Arrears followed up in one click</h3>
+        <p>Every overdue account, since when and how much. Email reminder or formal demand as a PDF, logged in the file; the TAL three-week threshold is flagged.</p>
       </div>
       <div class="fort">
-        <div class="ico" aria-hidden="true">🔐</div>
-        <h3>Tenant portal</h3>
-        <p>A secure link per tenant: their lease, account and receipts, shared documents, repair requests and their reply to the modification notice.</p>
+        <div class="ico" aria-hidden="true">📝</div>
+        <h3>Renewal season</h3>
+        <p>Every lease up for renewal, step by step: notice to send, reply expected, accepts, refuses, leaving. New rents suggested, notices in a batch, next leases created at once.</p>
       </div>
       <div class="fort">
-        <div class="ico" aria-hidden="true">🧾</div>
-        <h3>RL-31 slips</h3>
-        <p>Preparation and tracking of each tenant's RL-31 slip, due before the end of February.</p>
+        <div class="ico" aria-hidden="true">📈</div>
+        <h3>Rent increases per the TAL</h3>
+        <p>The TAL calculation method in force since 2026: base percentage, taxes, insurance and major work. New rent written to the leases, calculation details as a PDF.</p>
       </div>
       <div class="fort">
-        <div class="ico" aria-hidden="true">📊</div>
-        <h3>Expenses and return</h3>
-        <p>Taxes, insurance, interest… by building. Rent collected minus expenses and repairs: the actual return of each building.</p>
+        <div class="ico" aria-hidden="true">✍️</div>
+        <h3>Official lease and e-signature</h3>
+        <p>The official lease prepared from the lease data, side by side with the TAL platform. Leases, notices and letters signed online with a finger, with a signature certificate.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">🔑</div>
+        <h3>Re-renting: “For rent”</h3>
+        <p>The listing prepared from the unit, with photos, a public page, QR code and a printable sign. Applications, visits, then the chosen applicant becomes a tenant with their lease.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📋</div>
+        <h3>Digital move-in and move-out reports</h3>
+        <p>Filled in on the phone, room by room, with photos, meter readings and keys. The move-out report shows what deteriorated; the PDF is signed online.</p>
       </div>
       <div class="fort">
         <div class="ico" aria-hidden="true">🛠️</div>
-        <h3>Repairs</h3>
-        <p>Reported by a tenant or planned: contractor, costs and photos, from the report to the end of the work.</p>
+        <h3>Repairs and maintenance</h3>
+        <p>Purchase order to the contractor, their invoice, a status that updates itself. Preventive maintenance calendar (chimney, smoke detectors, water heater…) and 24-hour access notices prepared.</p>
       </div>
       <div class="fort">
-        <div class="ico" aria-hidden="true">📁</div>
-        <h3>Organized documents</h3>
-        <p>Signed leases, insurance policies with their expiry date, tax bills, contracts: all in one place, nothing expires silently.</p>
+        <div class="ico" aria-hidden="true">🔐</div>
+        <h3>Tenant space</h3>
+        <p>A secure link per tenant: lease, account and receipts, RL-31 slip, documents, repair requests, documents to sign — and rent paid by card online (option).</p>
       </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📄</div>
+        <h3>Letters, notices and RL-31 slips</h3>
+        <p>Welcome letter, notices of modification, access or repossession, and your own letter templates filled in from the lease. Each tenant's RL-31 slip as a PDF.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">🤖</div>
+        <h3>Automations</h3>
+        <p>Rent, reminders and owner alerts on their own. And your own: “when a signed lease is uploaded, send the welcome letter and the tenant space link”.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📌</div>
+        <h3>Notes and “Write to everyone”</h3>
+        <p>Every call, text or email noted in the tenant's file, with dated reminders. A notice to the whole building (water shut-off, work…) in one sending, noted for each tenant.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📊</div>
+        <h3>Expenses, return and taxes</h3>
+        <p>Expenses and repairs per building, real return, and the annual rental income statement on the lines of the T776 and TP-128, as a PDF for your accountant.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📚</div>
+        <h3>Linked to accounting</h3>
+        <p>As an option: rent, payments, expenses and contractor invoices flow on their own into kontrolshop's books, with accounts payable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="conteneur">
+    <span class="surtitre">Benefits</span>
+    <h2>Less paperwork, more rent collected.</h2>
+    <div class="fonctions">
+      <div class="fort">
+        <h3>⏱️ Hours saved every month</h3>
+        <p>Rent, receipts, reminders and notices happen on their own or in a batch. What took an evening takes a few clicks.</p>
+      </div>
+      <div class="fort">
+        <h3>⚖️ TAL deadlines met</h3>
+        <p>Notice periods, the one-month reply period, the three-week arrears threshold, refusals to bring to the TAL: kontrolshop works out the dates and lets you know.</p>
+      </div>
+      <div class="fort">
+        <h3>💰 Fewer unpaid rents</h3>
+        <p>Arrears stand out and are followed up in one click; the tenant sees their balance and can pay online.</p>
+      </div>
+      <div class="fort">
+        <h3>🗂️ Everything on record</h3>
+        <p>Every sending, call, signature and payment is logged in the file with its date: proof ready if a dispute arises.</p>
+      </div>
+      <div class="fort">
+        <h3>🏃 Re-rent faster</h3>
+        <p>The vacated unit shows up under “For rent”, the listing is ready in one click and the chosen applicant leaves with their lease.</p>
+      </div>
+      <div class="fort">
+        <h3>📱 Anywhere, nothing to install</h3>
+        <p>At the office, on a tablet or on the phone inside the unit. Your data stays in your own installation, separate from other customers'.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="forts journee" id="marche-a-suivre">
+  <div class="conteneur">
+    <div>
+      <span class="surtitre">How to get started</span>
+      <h2>Step by step.</h2>
+      <p class="intro">Onboarding is included: we do it with you.</p>
+      <ol class="etapes">
+        <li><time>1</time><p><b>Free demo.</b> We show you kontrolshop Real Estate with a sample portfolio: triplex, sixplex, mixed-use building, leases at every stage.</p></li>
+        <li><time>2</time><p><b>Your installation.</b> Your own app, under your name and logo, with its own separate database.</p></li>
+        <li><time>3</time><p><b>Landlord profile.</b> Your name, address and contact details, and who signs: they carry over to every lease, letter, notice and receipt.</p></li>
+        <li><time>4</time><p><b>Buildings and units.</b> The address completes itself; a photo or the street view, then the units floor by floor.</p></li>
+        <li><time>5</time><p><b>Tenants and leases.</b> Current leases, their rent and end date; signed leases are uploaded to the file.</p></li>
+        <li><time>6</time><p><b>Automations.</b> Rent posted on the 1st, pre-authorized debits and post-dated cheques, arrears reminders, alerts: tick what you want.</p></li>
+        <li><time>7</time><p><b>Tenant space.</b> The link goes out by email to each tenant: they see their account and receipts and make their requests there.</p></li>
+      </ol>
+    </div>
+    <div>
+      <span class="surtitre">Your year</span>
+      <h2>The landlord's calendar.</h2>
+      <p class="intro">For leases ending June 30, kontrolshop guides you through every season.</p>
+      <ol class="etapes">
+        <li><time>The 1st</time><p><b>Every month.</b> Rent posted, collected in a batch, receipts sent; arrears followed up in one click.</p></li>
+        <li><time>January</time><p><b>Rent increases.</b> The percentage published by the TAL, the calculation per building, the suggested new rent for each lease.</p></li>
+        <li><time>February</time><p><b>RL-31 slips.</b> Each tenant's copy as a PDF, to hand out by February 28.</p></li>
+        <li><time>March</time><p><b>Modification notices.</b> Sent by March 31, prepared in a batch and logged; replies are tracked.</p></li>
+        <li><time>April</time><p><b>Replies and re-renting.</b> With no reply within the month, the change is deemed accepted; a departure leads to “For rent”.</p></li>
+        <li><time>July 1</time><p><b>New leases.</b> Next leases begin, move-in and move-out reports done on the phone.</p></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -189,9 +301,9 @@
   <div class="conteneur cas">
     <div>
       <span class="surtitre">In action</span>
-      <h2>Lease season, without the stress</h2>
+      <h2>Lease season, stress-free</h2>
     </div>
-    <div class="exemple"><strong>Example</strong>Leases end on June 30 and the modification notices must go out on time. kontrolshop shows the leases whose notice needs to be sent; you generate the rent increase notice as a PDF and email it to each co-tenant — the sending is logged. The tenant replies from their portal, and the lease renews in one click with its new rent.</div>
+    <div class="exemple"><strong>Example</strong>In January, kontrolshop calculates the increases using the TAL method and suggests each lease's new rent. Modification notices go out in a batch by email, or are signed online — every sending is logged. Replies come in through the tenant space; a tenant who leaves puts their unit under “For rent”, and the chosen applicant leaves with their lease.</div>
   </div>
 </section>
 
@@ -214,11 +326,19 @@
     </details>
     <details>
       <summary>Does it replace the TAL lease?</summary>
-      <p>No. The lease remains the mandatory TAL form; kontrolshop helps you fill it out and keep track of it. Notices are letters with the wording required by the Civil Code of Québec.</p>
+      <p>No. The lease remains the mandatory form. kontrolshop prepares its data section by section for the TAL platform, side by side on screen, or fills it in on the form, then has it signed online. Notices are letters with the wording required by the Civil Code of Québec.</p>
     </details>
     <details>
       <summary>Can I try it before entering my buildings?</summary>
-      <p>Yes. A complete demo portfolio (triplex, sixplex and mixed-use building, with leases at every stage) loads in one click, then is removed all at once.</p>
+      <p>Yes. A complete demo portfolio (triplex, sixplex and mixed-use building, with leases at every stage, a unit for rent and its applications) loads in one click, then is removed all at once.</p>
+    </details>
+    <details>
+      <summary>Can my tenants pay online?</summary>
+      <p>Yes, with the Online payment option: the tenant pays their balance by card from their space, and the payment is posted to their account on its own with its receipt. Pre-authorized debits and post-dated cheques can also be posted on their own on the due date.</p>
+    </details>
+    <details>
+      <summary>How does onboarding work?</summary>
+      <p>It is included: we install your app under your name, then enter with you the landlord profile, your buildings, units, tenants and leases. See the steps above.</p>
     </details>
   </div>
 </section>
