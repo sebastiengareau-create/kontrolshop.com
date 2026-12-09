@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logiciel de gestion de copropriété au Québec | kontrolshop Copropriété</title>
-<meta name="description" content="Logiciel de gestion de copropriété au Québec : unités et quotes-parts, charges communes, cotisations, demandes de réparation, entretien préventif, documents et portail sécurisé des copropriétaires.">
+<meta name="description" content="Logiciel de gestion de copropriété au Québec : bâtiments, unités et quotes-parts, budget et cotisations, comptes à recevoir, assemblées et votes, fonds de prévoyance, bons de travail et portail des copropriétaires.">
 <link rel="canonical" href="https://www.kontrolshop.com/copropriete/">
 <link rel="alternate" hreflang="fr-CA" href="https://www.kontrolshop.com/copropriete/">
 <link rel="alternate" hreflang="en-CA" href="https://www.kontrolshop.com/en/condo/">
@@ -14,7 +14,7 @@
 <meta property="og:locale:alternate" content="en_CA">
 <meta property="og:site_name" content="kontrolshop">
 <meta property="og:title" content="Logiciel de gestion de copropriété au Québec | kontrolshop Copropriété">
-<meta property="og:description" content="Logiciel de gestion de copropriété au Québec : unités et quotes-parts, charges communes, cotisations, demandes de réparation, entretien préventif, documents et portail sécurisé des copropriétaires.">
+<meta property="og:description" content="Logiciel de gestion de copropriété au Québec : bâtiments, unités et quotes-parts, budget et cotisations, comptes à recevoir, assemblées et votes, fonds de prévoyance, bons de travail et portail des copropriétaires.">
 <meta property="og:image" content="https://www.kontrolshop.com/img/og-copropriete.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <link rel="icon" href="/img/icone.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css?v=2026-12-01">
-<style>:root{--accent:var(--copro)}</style>
+<style>:root{--accent:var(--copro)}.etapes::before{background:var(--copro)}.journee .conteneur{align-items:start}</style>
 <script type="application/ld+json">
 [
  {
@@ -54,7 +54,7 @@
   "inLanguage": "fr-CA",
   "url": "https://www.kontrolshop.com/copropriete/",
   "image": "https://www.kontrolshop.com/img/og-copropriete.jpg",
-  "description": "Logiciel de gestion de copropriété au Québec : unités et quotes-parts, charges communes, cotisations, demandes de réparation, entretien préventif, documents et portail sécurisé des copropriétaires.",
+  "description": "Logiciel de gestion de copropriété au Québec : bâtiments, unités et quotes-parts, budget et cotisations, comptes à recevoir, assemblées et votes, fonds de prévoyance, bons de travail et portail des copropriétaires.",
   "publisher": {
    "@type": "Organization",
    "name": "kontrolshop",
@@ -96,6 +96,30 @@
      "@type": "Answer",
      "text": "Oui. On active seulement les sections utiles ; le logiciel s'adapte de quelques unités à plusieurs immeubles."
     }
+   },
+   {
+    "@type": "Question",
+    "name": "Peut-on gérer plusieurs bâtiments ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Oui. Chaque bâtiment a ses unités, ses quotes-parts à 100 %, son budget et ses fonds ; une assemblée peut viser toute la copropriété ou un seul bâtiment."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Les copropriétaires peuvent-ils payer en ligne ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Oui, avec l'option Paiement en ligne : le copropriétaire paie le solde de son unité par carte depuis son portail, et le paiement s'inscrit tout seul à son compte avec son reçu."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Comment se passe la mise en route ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Elle est offerte : on installe votre appli au nom du syndicat, puis on entre avec vous les bâtiments, les unités, les quotes-parts, les copropriétaires et le budget. Voyez la marche à suivre plus haut."
+    }
    }
   ]
  }
@@ -127,10 +151,11 @@
       <nav class="fil" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › kontrolshop Copropriété</nav>
       <span class="surtitre">kontrolshop Copropriété</span>
       <h1>Logiciel de gestion de copropriété<span class="sous">Pour les syndicats et leurs gestionnaires</span></h1>
-      <p class="intro">Les finances, l'entretien et les communications du syndicat, clairs pour le conseil d'administration comme pour les copropriétaires — avec un portail sécurisé où chacun voit son solde, ses documents et ses demandes.</p>
+      <p class="intro">Les finances, l'entretien, les assemblées et les communications du syndicat, clairs pour le conseil d'administration comme pour les copropriétaires. Cotisations et avis qui se font tout seuls, fonds suivis de près — et un portail sécurisé où chacun voit son solde, ses documents et ses demandes.</p>
       <div class="actions">
         <a class="btn btn-plein" href="/?secteur=copropriete#contact">Demander une démo</a>
         <a class="btn btn-contour" href="#fonctions">Voir les fonctions</a>
+        <a class="btn btn-contour" href="/copropriete/kontrolshop-copropriete.pdf" download>Fiche en PDF</a>
       </div>
     </div>
     <div class="hero-visuel">
@@ -145,45 +170,145 @@
     <h2>Tout ce qu'il vous faut, au même endroit.</h2>
     <div class="fonctions">
       <div class="fort">
+        <div class="ico" aria-hidden="true">🏙️</div>
+        <h3>Tableau de bord illustré</h3>
+        <p>Vos bâtiments dessinés dans leur rue, une fenêtre par unité : cotisations à jour, en retard, demande en cours, sans propriétaire. Et la liste « À faire » du syndicat.</p>
+      </div>
+      <div class="fort">
         <div class="ico" aria-hidden="true">🏢</div>
-        <h3>Unités et quotes-parts</h3>
-        <p>Fiche de chaque unité : quote-part, stationnements, rangements, occupants et locataires.</p>
+        <h3>Bâtiments, unités et quotes-parts</h3>
+        <p>Un ou plusieurs bâtiments, chacun avec son plan par étages et ses quotes-parts à 100 %. Stationnements, rangements, occupants et locataires de chaque unité.</p>
       </div>
       <div class="fort">
         <div class="ico" aria-hidden="true">👥</div>
-        <h3>Copropriétaires et historique</h3>
-        <p>Fiche de chaque copropriétaire et historique des propriétaires de chaque unité, ventes comprises.</p>
+        <h3>Copropriétaires et occupants</h3>
+        <p>Historique des propriétaires de chaque unité, contact d'urgence, clés magnétiques, personnes à mobilité réduite à aider en cas d'évacuation — jamais visibles au portail.</p>
       </div>
       <div class="fort">
         <div class="ico" aria-hidden="true">💰</div>
-        <h3>Charges communes</h3>
-        <p>Budget annuel réparti selon les quotes-parts, cotisations générées chaque mois, paiements et solde de chaque unité.</p>
+        <h3>Budget et cotisations</h3>
+        <p>Un budget par bâtiment, réparti en cotisations selon les quotes-parts. Les cotisations du mois se génèrent toutes seules le 1er.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">💵</div>
+        <h3>Comptes à recevoir</h3>
+        <p>À recevoir, en retard, payé d'avance : chaque unité d'un coup d'œil. Payé en un clic ou paiement partiel, reçu en PDF envoyé par courriel.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📨</div>
+        <h3>Relevés et avis de retard</h3>
+        <p>Relevé de compte et avis de retard de chaque unité en PDF ou par courriel, et l'avis envoyé d'un coup à toutes les unités en retard.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">🗳️</div>
+        <h3>Assemblées des copropriétaires</h3>
+        <p>Ordre du jour, avis de convocation avec procuration, présences et quorum, votes selon la majorité du Code civil, procès-verbal en PDF rangé au portail.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📊</div>
+        <h3>Dépenses comparées au budget</h3>
+        <p>Assurances, électricité, déneigement, entretien… par poste et par bâtiment, comparés au budget de l'exercice, avec les factures des bons de travail.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">🏦</div>
+        <h3>Fonds de prévoyance et d'autoassurance</h3>
+        <p>Le solde de chaque fonds, mois par mois : cotisations versées, intérêts, travaux et franchises payés. Une courbe et un journal ligne par ligne.</p>
       </div>
       <div class="fort">
         <div class="ico" aria-hidden="true">🛠️</div>
-        <h3>Demandes de réparation</h3>
-        <p>Signalements avec photos, transformés en bons de travail confiés aux fournisseurs, avec suivi des coûts.</p>
+        <h3>Demandes et bons de travail</h3>
+        <p>Signalement avec photos, bon de commande au fournisseur à signer, sa facture, un statut qui suit tout seul — payé par le fonds de prévoyance au besoin.</p>
       </div>
       <div class="fort">
         <div class="ico" aria-hidden="true">🗓️</div>
         <h3>Entretien préventif</h3>
-        <p>Calendrier des inspections et des entretiens récurrents : toiture, ascenseur, extincteurs… rien n'est oublié.</p>
-      </div>
-      <div class="fort">
-        <div class="ico" aria-hidden="true">📁</div>
-        <h3>Documents du syndicat</h3>
-        <p>Procès-verbaux, règlements, états financiers, classés et partagés selon ce que chacun a le droit de voir.</p>
+        <p>Calendrier des inspections et entretiens récurrents : toiture, ascenseur, extincteurs… en retard ou à venir, rappelés dans « À faire ».</p>
       </div>
       <div class="fort">
         <div class="ico" aria-hidden="true">🔐</div>
         <h3>Portail des copropriétaires</h3>
-        <p>Un lien sécurisé propre à chaque copropriétaire : ses unités, son solde, ses documents, ses demandes et leur progression.</p>
+        <p>Un lien sécurisé par copropriétaire : solde, relevé et reçus, procès-verbaux et avis, ses demandes — et le solde payé par carte en ligne (option).</p>
       </div>
       <div class="fort">
-        <div class="ico" aria-hidden="true">📒</div>
-        <h3>Comptabilité du syndicat</h3>
-        <p>Plan comptable, états financiers, conciliation bancaire et prévisions, alimentés par les cotisations et les dépenses.</p>
+        <div class="ico" aria-hidden="true">🤖</div>
+        <h3>Automatisations</h3>
+        <p>Cotisations générées le 1er, avis de retard envoyés après le délai choisi, avis aux gestionnaires : budget à adopter, convocation à envoyer, procès-verbal à ranger.</p>
       </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📌</div>
+        <h3>Mémos et « Écrire à tous »</h3>
+        <p>Chaque appel, texto ou courriel noté au dossier, avec rappels datés. Un avis à tout un bâtiment (coupure d'eau, travaux, assemblée…) en un envoi.</p>
+      </div>
+      <div class="fort">
+        <div class="ico" aria-hidden="true">📚</div>
+        <h3>Relié à la comptabilité</h3>
+        <p>En option : cotisations réparties entre le fonds d'exploitation, de prévoyance et d'autoassurance, paiements et factures des fournisseurs passent tout seuls aux livres.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="conteneur">
+    <span class="surtitre">Avantages</span>
+    <h2>Moins de paperasse, plus de temps pour le syndicat.</h2>
+    <div class="fonctions">
+      <div class="fort">
+        <h3>⏱️ Moins de travail pour le CA</h3>
+        <p>Cotisations, reçus, relevés, avis de retard et convocations se font tout seuls ou en lot. Les administrateurs bénévoles gagnent leurs soirées.</p>
+      </div>
+      <div class="fort">
+        <h3>💰 Cotisations mieux encaissées</h3>
+        <p>Les retards sautent aux yeux, l'avis part d'un clic et le copropriétaire peut payer son solde en ligne.</p>
+      </div>
+      <div class="fort">
+        <h3>⚖️ Des assemblées en règle</h3>
+        <p>Quorum, majorités des articles 1096 à 1098 du Code civil, droit de vote après plus de trois mois de retard : calculés pour vous, consignés au procès-verbal.</p>
+      </div>
+      <div class="fort">
+        <h3>🏦 Des fonds suivis de près</h3>
+        <p>Fonds de prévoyance et d'autoassurance, budget et réel : le conseil sait où en est l'argent du syndicat à tout moment.</p>
+      </div>
+      <div class="fort">
+        <h3>🔎 La transparence, sans appels</h3>
+        <p>Chaque copropriétaire voit son solde, ses documents et l'avancement de ses demandes au portail — moins de questions au téléphone.</p>
+      </div>
+      <div class="fort">
+        <h3>🗂️ Tout est documenté</h3>
+        <p>Avis, envois, votes, bons de commande et paiements sont consignés avec leur date : l'historique du syndicat passe d'un conseil à l'autre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="forts journee" id="marche-a-suivre">
+  <div class="conteneur">
+    <div>
+      <span class="surtitre">Marche à suivre</span>
+      <h2>Démarrer, étape par étape.</h2>
+      <p class="intro">La mise en route est offerte : on la fait avec vous.</p>
+      <ol class="etapes">
+        <li><time>1</time><p><b>Démonstration gratuite.</b> On vous montre kontrolshop Copropriété avec une copropriété d'exemple : deux bâtiments, budgets, retards, assemblée et fonds.</p></li>
+        <li><time>2</time><p><b>Votre installation.</b> Votre propre appli, au nom et au logo du syndicat, avec sa base de données à part.</p></li>
+        <li><time>3</time><p><b>Bâtiments et unités.</b> L'adresse se complète toute seule ; puis les unités par étage et leurs quotes-parts, vérifiées à 100 %.</p></li>
+        <li><time>4</time><p><b>Copropriétaires.</b> Les propriétaires de chaque unité, leurs coordonnées, et au besoin les occupants et locataires.</p></li>
+        <li><time>5</time><p><b>Budget et fonds.</b> Le budget de l'exercice de chaque bâtiment, puis le solde de départ des fonds de prévoyance et d'autoassurance.</p></li>
+        <li><time>6</time><p><b>Automatisations.</b> Cotisations du 1er, avis de retard, avis aux gestionnaires : on coche ce qu'on veut.</p></li>
+        <li><time>7</time><p><b>Portail.</b> Le lien part par courriel à chaque copropriétaire : il y voit son solde et ses documents, et y fait ses demandes.</p></li>
+      </ol>
+    </div>
+    <div>
+      <span class="surtitre">Votre exercice</span>
+      <h2>Le calendrier du syndicat.</h2>
+      <p class="intro">D'un mois à l'autre et d'une assemblée à l'autre, kontrolshop vous guide.</p>
+      <ol class="etapes">
+        <li><time>Le 1er</time><p><b>Chaque mois.</b> Cotisations générées, paiements encaissés, reçus envoyés ; les retards se relancent d'un clic.</p></li>
+        <li><time>Au besoin</time><p><b>Demandes et travaux.</b> Le signalement devient bon de travail ; la facture du fournisseur s'inscrit et le statut suit.</p></li>
+        <li><time>Budget</time><p><b>Avant l'exercice.</b> Le budget de chaque bâtiment est préparé et adopté ; les cotisations se recalculent selon les quotes-parts.</p></li>
+        <li><time>J-30</time><p><b>Convocation.</b> L'avis de convocation part avec l'ordre du jour et la procuration, dans le délai prévu par votre déclaration.</p></li>
+        <li><time>AGA</time><p><b>Assemblée.</b> Présences, procurations, quorum et votes en direct, selon la majorité de chaque point.</p></li>
+        <li><time>Après</time><p><b>Procès-verbal.</b> En PDF avec les résultats et le registre des présences, rangé au portail des copropriétaires.</p></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -194,7 +319,7 @@
       <span class="surtitre">En action</span>
       <h2>Une infiltration d'eau, réglée sans un appel</h2>
     </div>
-    <div class="exemple"><strong>Exemple</strong>Un copropriétaire signale une infiltration d'eau depuis son portail, photo à l'appui. Le gestionnaire crée le bon de travail pour le couvreur et le suit jusqu'à la facture. Le copropriétaire voit la progression de sa demande en ligne ; le coût se retrouve directement dans les livres du syndicat.</div>
+    <div class="exemple"><strong>Exemple</strong>Un copropriétaire signale une infiltration d'eau depuis son portail, photo à l'appui. Le gestionnaire crée le bon de travail et envoie au couvreur le bon de commande à signer ; la facture inscrite, le statut passe à « terminé » et le coût est payé par le fonds de prévoyance. Le copropriétaire suit sa demande en ligne, sans un appel.</div>
   </div>
 </section>
 
@@ -226,6 +351,18 @@
     <details>
       <summary>Convient-il à une petite copropriété ?</summary>
       <p>Oui. On active seulement les sections utiles ; le logiciel s'adapte de quelques unités à plusieurs immeubles.</p>
+    </details>
+    <details>
+      <summary>Peut-on gérer plusieurs bâtiments ?</summary>
+      <p>Oui. Chaque bâtiment a ses unités, ses quotes-parts à 100 %, son budget et ses fonds ; une assemblée peut viser toute la copropriété ou un seul bâtiment.</p>
+    </details>
+    <details>
+      <summary>Les copropriétaires peuvent-ils payer en ligne ?</summary>
+      <p>Oui, avec l'option Paiement en ligne : le copropriétaire paie le solde de son unité par carte depuis son portail, et le paiement s'inscrit tout seul à son compte avec son reçu.</p>
+    </details>
+    <details>
+      <summary>Comment se passe la mise en route ?</summary>
+      <p>Elle est offerte : on installe votre appli au nom du syndicat, puis on entre avec vous les bâtiments, les unités, les quotes-parts, les copropriétaires et le budget. Voyez la marche à suivre plus haut.</p>
     </details>
   </div>
 </section>

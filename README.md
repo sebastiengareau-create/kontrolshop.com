@@ -84,12 +84,13 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
   `/en/?sector=garage|farm|condo|real-estate|premium#contact`. Le logiciel
   lui-même est en français : la FAQ de `/en/` le dit, à changer si une
   version anglaise de l'interface arrive.
-- **Fiches PDF** (`immobilier/kontrolshop-immobilier.pdf`,
-  `en/real-estate/kontrolshop-real-estate.pdf`, bouton « Fiche en PDF » de la
-  page) : fabriquées à partir des pages par `python3 fiches/fabriquer.py`
-  (Chromium par Playwright) — mêmes fonctions, avantages et marche à suivre.
-  À relancer après chaque modification de `/immobilier/` ou
-  `/en/real-estate/`, sinon la fiche ne suit plus la page.
+- **Fiches PDF** (bouton « Fiche en PDF » des pages Immobilier et
+  Copropriété : `immobilier/kontrolshop-immobilier.pdf`,
+  `en/real-estate/kontrolshop-real-estate.pdf`,
+  `copropriete/kontrolshop-copropriete.pdf`, `en/condo/kontrolshop-condo.pdf`) :
+  fabriquées à partir des pages par `python3 fiches/fabriquer.py` (Chromium par
+  Playwright) — mêmes fonctions, avantages et marche à suivre. À relancer après
+  chaque modification de ces pages, sinon la fiche ne suit plus la page.
 - **Courriel de contact** : `info@kontrolshop.com` (4 endroits dans
   `index.html` et autant dans `en/index.html`). Le formulaire ouvre le logiciel de courriel du visiteur,
   déjà rempli — pas de serveur à entretenir.
