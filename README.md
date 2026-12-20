@@ -8,6 +8,9 @@ un peu de JavaScript, sans dépendance ni compilation). À part de l'appli
 index.html     page d'accueil (onglets des déclinaisons, formulaire de démo)
 garage/ ferme/ copropriete/ immobilier/ vr/   une page par déclinaison (référencement)
 prix/          prix de chaque déclinaison, options, mise en route offerte
+calcul-hausse-loyer/  calculateur gratuit de hausse de loyer (méthode du TAL) — script commun
+               js/calcul-hausse-loyer.js ; ajouter chaque janvier le pourcentage publié
+               par le TAL dans POURCENTAGES (et dans l'appli, POURCENTAGES_BASE_TAL)
 comparaison/   kontrolshop face à Gem-car, Sage 50 et Odoo (coût sur 3 ans, fonctions),
                et fonctions Immobilier et Copropriété face à ImmoAdmin, MonParc,
                CondoAide et Kohabit (vérifiés sur leurs sites le 9 décembre 2026)
@@ -82,6 +85,7 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
   | `/vr/` | `/en/rv/` |
   | `/prix/` | `/en/pricing/` |
   | `/comparaison/` | `/en/comparison/` |
+  | `/calcul-hausse-loyer/` | `/en/rent-increase-calculator/` |
 
   Les deux versions se pointent l'une l'autre : balises
   `<link rel="alternate" hreflang=…>` dans `<head>`, bouton **EN / FR** de

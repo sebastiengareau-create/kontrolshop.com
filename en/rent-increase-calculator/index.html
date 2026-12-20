@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Québec rent increase calculator 2027 (TAL method) | kontrolshop</title>
+<meta name="description" content="Free Québec rent increase calculator using the TAL's new method: base percentage, municipal and school taxes, insurance and major work. New rent and the dates for the notice of modification of the lease.">
+<link rel="canonical" href="https://www.kontrolshop.com/en/rent-increase-calculator/">
+<link rel="alternate" hreflang="fr-CA" href="https://www.kontrolshop.com/calcul-hausse-loyer/">
+<link rel="alternate" hreflang="en-CA" href="https://www.kontrolshop.com/en/rent-increase-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://www.kontrolshop.com/calcul-hausse-loyer/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_CA">
+<meta property="og:locale:alternate" content="fr_CA">
+<meta property="og:site_name" content="kontrolshop">
+<meta property="og:title" content="Québec rent increase calculator 2027 (TAL method)">
+<meta property="og:description" content="Free calculator: base percentage, taxes, insurance and major work. The new rent and the notice dates, in seconds.">
+<meta property="og:image" content="https://www.kontrolshop.com/img/og-immobilier-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kontrolshop.com/en/rent-increase-calculator/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1216">
+<link rel="icon" href="/img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css?v=2026-12-09">
+<style>
+:root{--accent:var(--immo)}
+.calc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:start}
+.calc fieldset{border:1px solid var(--ligne);border-radius:var(--rayon);background:var(--carte);padding:20px 22px 22px;margin:0 0 18px}
+.calc legend{font-weight:700;padding:0 .4em}
+.calc legend small{font-weight:400;color:var(--pale)}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc label{display:grid;gap:6px;font-size:.92rem;color:var(--doux)}
+.calc .seul{grid-column:1/-1}
+.note{font-size:.86rem;color:var(--pale);margin:.6em 0 0}
+.note.attention{color:#e9c46a}
+.resultat{position:sticky;top:88px;background:linear-gradient(180deg,color-mix(in srgb,var(--immo) 16%,var(--carte)),var(--carte));border:1px solid color-mix(in srgb,var(--immo) 45%,var(--ligne));border-radius:var(--rayon);padding:24px}
+.resultat .grand{font-size:2.6rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.resultat .hausse{color:var(--doux);margin:.2em 0 1em}
+.resultat table{width:100%;border-collapse:collapse;font-size:.95rem}
+.resultat th,.resultat td{padding:.45em 0;border-bottom:1px solid var(--ligne);text-align:left;font-weight:400}
+.resultat td{text-align:right;white-space:nowrap}
+.resultat tr.somme th,.resultat tr.somme td{font-weight:700;color:var(--texte)}
+.resultat ul{padding-left:1.1em;color:var(--doux);font-size:.88rem;margin:1em 0}
+.avis{background:var(--fond-2);border:1px dashed color-mix(in srgb,var(--immo) 55%,var(--ligne));border-radius:12px;padding:14px 16px;font-size:.9rem;color:var(--doux);margin:0 0 1em}
+.avis b{color:var(--texte);display:block;margin-bottom:.3em}
+.vide{color:var(--pale)}
+.methode{counter-reset:m;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.methode li{background:var(--carte);border:1px solid var(--ligne);border-top:3px solid var(--immo);border-radius:var(--rayon);padding:22px}
+.methode li::before{counter-increment:m;content:counter(m);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--immo);color:#fff;font-weight:700;margin-bottom:.6em}
+.delais{width:100%;border-collapse:collapse;background:var(--carte);border-radius:var(--rayon);overflow:hidden}
+.delais th,.delais td{padding:.8em 1em;border-bottom:1px solid var(--ligne);text-align:left;vertical-align:top}
+.delais thead th{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--pale)}
+@media (max-width:700px){.delais,.delais tbody,.delais tr,.delais td{display:block}.delais thead{display:none}.delais td:first-child{font-weight:700;border-bottom:0;padding-bottom:0}}
+@media (max-width:900px){.calc{grid-template-columns:1fr}.resultat{position:static}.champs{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kontrolshop.com/en/"},
+   {"@type": "ListItem", "position": 2, "name": "kontrolshop Real Estate", "item": "https://www.kontrolshop.com/en/real-estate/"},
+   {"@type": "ListItem", "position": 3, "name": "Rent increase calculator", "item": "https://www.kontrolshop.com/en/rent-increase-calculator/"}
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Québec rent increase calculator (TAL method)",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "en-CA",
+  "url": "https://www.kontrolshop.com/en/rent-increase-calculator/",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"},
+  "description": "Free Québec rent increase calculator using the Tribunal administratif du logement's method in force since 2026: base percentage, taxes, insurance and major work.",
+  "publisher": {"@type": "Organization", "name": "kontrolshop", "url": "https://www.kontrolshop.com/"}
+ },
+ {
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much can a landlord raise the rent in 2027?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "There is no fixed cap in Québec: the landlord proposes an increase in the notice of modification. If the tenant refuses, the TAL (Tribunal administratif du logement) sets the rent with its method: the base percentage, plus the part of the tax and insurance increase above that percentage, plus a share of major work. The base percentage was 3.1% in 2026; the 2027 percentage is published by the TAL in mid-January 2027."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "When must the notice of modification of the lease be sent?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For a lease of 12 months or more, 3 to 6 months before the end of the lease: between January 1 and March 31 for a lease ending June 30. For a lease of less than 12 months, 1 to 2 months before the end. For a lease with no fixed term, 1 to 2 months before the modification."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What happens if the tenant refuses the increase?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The tenant has one month after receiving the notice to answer; with no answer, they are deemed to accept. If they refuse, they can stay and the landlord has one month after the refusal to ask the TAL to set the rent. Without that application, the lease is renewed on the same terms."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do taxes and insurance count in the calculation?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only the part of their increase above the base percentage counts. That yearly amount for the building is shared among the units according to their rent, then divided by 12 to get the monthly increase."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What about major work?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Capital expenditures, grants and subsidies deducted, add a percentage of the expense each year (5% in this calculator; check the year's rate in the TAL's table), divided by 12. Building-wide work is shared according to the unit's rent; work on a single unit counts in full for that unit."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is this calculation official?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, it is an estimate that follows the published method. Only the TAL sets the rent when the tenant refuses the increase, and its own tools prevail. The calculation runs in your browser: nothing is sent or stored."
+   }
+  }
+ ]
+}
+]
+</script>
+</head>
+<body>
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="/en/" aria-label="kontrolshop — home"><img src="/img/logo.svg" alt="kontrolshop" width="811" height="244"></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/en/real-estate/">Real Estate</a>
+      <a href="/en/pricing/">Pricing</a>
+      <a href="#questions">FAQ</a>
+      <a class="langue" href="/calcul-hausse-loyer/" hreflang="fr-CA" lang="fr-CA" aria-label="Version française">FR</a>
+      <a class="btn btn-contour btn-connexion" href="https://template-production-da86.up.railway.app/login">Log in</a>
+      <a class="btn btn-plein" href="/en/?sector=real-estate#contact"><span class="long">Request a demo</span><span class="court">Demo</span></a>
+    </nav>
+  </div>
+</header>
+<main>
+<section style="padding-bottom:40px">
+  <div class="conteneur">
+    <nav class="fil" aria-label="Breadcrumb"><a href="/en/">Home</a> › <a href="/en/real-estate/">kontrolshop Real Estate</a> › Rent increase calculator</nav>
+    <span class="surtitre">Free tool · TAL method since 2026</span>
+    <h1>Québec rent increase calculator</h1>
+    <p class="intro">Enter the current rent and, if you have them, the building's taxes, insurance and major work. You get the new rent under the method of the Tribunal administratif du logement (TAL), Québec's housing tribunal, and the dates to send the notice of modification of the lease. Nothing is sent: the calculation runs in your browser.</p>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="conteneur calc">
+    <form id="calculateur" novalidate>
+      <fieldset>
+        <legend>The unit</legend>
+        <div class="champs">
+          <label>Current monthly rent ($)<input id="loyer" inputmode="decimal" value="1200" autocomplete="off"></label>
+          <label>Total monthly rents of the building ($)<input id="total-loyers" inputmode="decimal" placeholder="Leave empty for a single unit" autocomplete="off"></label>
+          <label>Year of the base percentage
+            <select id="annee-taux">
+              <option value="2026">2026</option>
+              <option value="2027" selected>2027</option>
+            </select>
+          </label>
+          <label>Base percentage (%)<input id="taux" inputmode="decimal" value="3.1" autocomplete="off"></label>
+        </div>
+        <p class="note" id="note-taux"></p>
+      </fieldset>
+      <fieldset>
+        <legend>Building taxes and insurance <small>— optional, yearly amounts</small></legend>
+        <div class="champs">
+          <label>Municipal and school taxes, previous year ($)<input id="taxes-avant" inputmode="decimal" autocomplete="off"></label>
+          <label>Municipal and school taxes, this year ($)<input id="taxes-apres" inputmode="decimal" autocomplete="off"></label>
+          <label>Insurance, previous year ($)<input id="ass-avant" inputmode="decimal" autocomplete="off"></label>
+          <label>Insurance, this year ($)<input id="ass-apres" inputmode="decimal" autocomplete="off"></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Major work <small>— optional</small></legend>
+        <div class="champs">
+          <label>Building-wide work ($)<input id="trav-imm" inputmode="decimal" placeholder="Roof, windows, balconies…" autocomplete="off"></label>
+          <label>Grants and subsidies received ($)<input id="aide-imm" inputmode="decimal" autocomplete="off"></label>
+          <label>Work on this unit only ($)<input id="trav-log" inputmode="decimal" placeholder="Kitchen, bathroom…" autocomplete="off"></label>
+          <label>Grants and subsidies received ($)<input id="aide-log" inputmode="decimal" autocomplete="off"></label>
+          <label>Major work rate (% per year)<input id="taux-immo" inputmode="decimal" value="5" autocomplete="off"></label>
+        </div>
+        <p class="note">The year's rate is in the <a href="https://www.tal.gouv.qc.ca/fr/reconduction-du-bail-et-fixation-de-loyer/pourcentages-applicables-aux-criteres-de-fixation-de-loyer" rel="noopener" target="_blank" hreflang="fr-CA">TAL's table of percentages</a> (in French).</p>
+      </fieldset>
+      <fieldset>
+        <legend>Notice dates</legend>
+        <div class="champs">
+          <label>Lease term
+            <select id="duree">
+              <option value="12" selected>12 months or more</option>
+              <option value="moins">Less than 12 months</option>
+              <option value="indet">No fixed term</option>
+            </select>
+          </label>
+          <label>The increase takes effect on<input id="date-effet" type="date" value="2027-07-01"></label>
+        </div>
+        <p class="note">The day after the lease ends (July 1 for a lease ending June 30); for a lease with no fixed term, the date of the modification.</p>
+      </fieldset>
+    </form>
+    <aside class="resultat" aria-live="polite">
+      <span class="surtitre">Estimated new rent</span>
+      <div id="resultat" hidden>
+        <div class="grand" id="nouveau-loyer"></div>
+        <p class="hausse" id="hausse"></p>
+        <table><tbody id="detail"></tbody></table>
+        <ul id="notes"></ul>
+        <p class="avis" id="avis" hidden></p>
+        <button type="button" class="btn btn-contour" id="copier">Copy the summary</button>
+      </div>
+      <noscript><p class="vide">The calculator needs JavaScript.</p></noscript>
+      <p class="note">Estimate under the method published by the TAL. Only the TAL sets the rent when the tenant refuses the increase.</p>
+    </aside>
+  </div>
+</section>
+<section class="forts">
+  <div class="conteneur">
+    <span class="surtitre">The method</span>
+    <h2>How the TAL calculates the increase since 2026.</h2>
+    <p class="intro">For notices of modification given since January 1, 2026, the TAL no longer looks at all of the building's expenses. It adds four parts.</p>
+    <ol class="methode">
+      <li><h3>The base percentage</h3><p>Published each January from Québec inflation (three-year average of the consumer price index), applied to the current rent. It was 3.1% in 2026.</p></li>
+      <li><h3>Taxes</h3><p>The building's municipal and school taxes: only the part of their increase above the base percentage counts, shared according to the unit's rent, divided by 12.</p></li>
+      <li><h3>Insurance</h3><p>Same rule as taxes: the part of the premium increase above the base percentage, prorated to the unit, divided by 12.</p></li>
+      <li><h3>Major work</h3><p>Capital expenditures, grants deducted: a percentage of the expense per year (5% here), divided by 12. Work on a single unit counts in full for that unit.</p></li>
+    </ol>
+  </div>
+</section>
+<section>
+  <div class="conteneur">
+    <span class="surtitre">Deadlines</span>
+    <h2>When to send the notice of modification.</h2>
+    <table class="delais">
+      <thead><tr><th>Lease</th><th>Landlord's notice</th><th>Then</th></tr></thead>
+      <tbody>
+        <tr><td>12 months or more</td><td>3 to 6 months before the lease ends — between January 1 and March 31 for a lease ending June 30</td><td rowspan="3">The tenant has one month to answer; with no answer, they are deemed to accept. If they refuse, the landlord has one month to apply to the TAL, otherwise the lease is renewed on the same terms.</td></tr>
+        <tr><td>Less than 12 months</td><td>1 to 2 months before the lease ends</td></tr>
+        <tr><td>No fixed term</td><td>1 to 2 months before the modification</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="forts">
+  <div class="conteneur cas">
+    <div>
+      <span class="surtitre">Several units?</span>
+      <h2>kontrolshop does this for all your leases.</h2>
+    </div>
+    <div class="exemple"><strong>kontrolshop Real Estate</strong>The calculation per building with your taxes, insurance and work, the new rent suggested for each lease, notices of modification prepared in batch, sent by email or signed online, then the answers tracked and the TAL deadlines watched. The software itself is in French. <a href="/en/real-estate/">See kontrolshop Real Estate</a>.</div>
+  </div>
+</section>
+<section class="faq" id="questions" style="background:none">
+  <div class="conteneur">
+    <span class="surtitre">Frequently asked questions</span>
+    <h2>Good to know.</h2>
+    <details>
+      <summary>How much can a landlord raise the rent in 2027?</summary>
+      <p>There is no fixed cap in Québec: the landlord proposes an increase in the notice of modification. If the tenant refuses, the TAL (Tribunal administratif du logement) sets the rent with its method: the base percentage, plus the part of the tax and insurance increase above that percentage, plus a share of major work. The base percentage was 3.1% in 2026; the 2027 percentage is published by the TAL in mid-January 2027.</p>
+    </details>
+    <details>
+      <summary>When must the notice of modification of the lease be sent?</summary>
+      <p>For a lease of 12 months or more, 3 to 6 months before the end of the lease: between January 1 and March 31 for a lease ending June 30. For a lease of less than 12 months, 1 to 2 months before the end. For a lease with no fixed term, 1 to 2 months before the modification.</p>
+    </details>
+    <details>
+      <summary>What happens if the tenant refuses the increase?</summary>
+      <p>The tenant has one month after receiving the notice to answer; with no answer, they are deemed to accept. If they refuse, they can stay and the landlord has one month after the refusal to ask the TAL to set the rent. Without that application, the lease is renewed on the same terms.</p>
+    </details>
+    <details>
+      <summary>How do taxes and insurance count in the calculation?</summary>
+      <p>Only the part of their increase above the base percentage counts. That yearly amount for the building is shared among the units according to their rent, then divided by 12 to get the monthly increase.</p>
+    </details>
+    <details>
+      <summary>What about major work?</summary>
+      <p>Capital expenditures, grants and subsidies deducted, add a percentage of the expense each year (5% in this calculator; check the year's rate in the TAL's table), divided by 12. Building-wide work is shared according to the unit's rent; work on a single unit counts in full for that unit.</p>
+    </details>
+    <details>
+      <summary>Is this calculation official?</summary>
+      <p>No, it is an estimate that follows the published method. Only the TAL sets the rent when the tenant refuses the increase, and its own tools prevail. The calculation runs in your browser: nothing is sent or stored.</p>
+    </details>
+  </div>
+</section>
+<section class="appel forts">
+  <div class="conteneur">
+    <h2>Lease season, without the stress.</h2>
+    <p class="intro">A free demo of kontrolshop Real Estate, with a sample portfolio.</p>
+    <a class="btn btn-plein" href="/en/?sector=real-estate#contact">Request a demo</a>
+    <div class="autres">
+      <a href="/en/real-estate/" style="--c:var(--immo)"><span><b>kontrolshop Real Estate</b><small>For owners of income properties</small></span></a>
+      <a href="/en/condo/" style="--c:var(--copro)"><span><b>kontrolshop Condo</b><small>For condo associations and their managers</small></span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied">
+  <div class="conteneur">
+    <img src="/img/logo.svg" alt="kontrolshop" width="811" height="244">
+    <span>Everything under kontrol. · © <span id="annee">2026</span> kontrolshop · <a href="/en/pricing/">Pricing</a> · <a href="/en/comparison/">Comparison</a> · <a href="https://template-production-da86.up.railway.app/login">Customer login</a> · <a href="/calcul-hausse-loyer/" hreflang="fr-CA" lang="fr-CA">Français</a></span>
+  </div>
+</footer>
+<script>document.getElementById("annee").textContent = new Date().getFullYear();</script>
+<script src="/js/calcul-hausse-loyer.js?v=2026-12-20"></script>
+</body>
+</html>

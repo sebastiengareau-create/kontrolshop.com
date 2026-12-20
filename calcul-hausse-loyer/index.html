@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul de la hausse de loyer 2027 au Québec (méthode du TAL) | kontrolshop</title>
+<meta name="description" content="Calculateur gratuit de l'augmentation de loyer selon la nouvelle méthode du TAL : pourcentage de base, taxes municipales et scolaires, assurances et travaux majeurs. Nouveau loyer et dates de l'avis de modification du bail.">
+<link rel="canonical" href="https://www.kontrolshop.com/calcul-hausse-loyer/">
+<link rel="alternate" hreflang="fr-CA" href="https://www.kontrolshop.com/calcul-hausse-loyer/">
+<link rel="alternate" hreflang="en-CA" href="https://www.kontrolshop.com/en/rent-increase-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://www.kontrolshop.com/calcul-hausse-loyer/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_CA">
+<meta property="og:site_name" content="kontrolshop">
+<meta property="og:title" content="Calcul de la hausse de loyer 2027 au Québec (méthode du TAL)">
+<meta property="og:description" content="Calculateur gratuit : pourcentage de base, taxes, assurances et travaux majeurs. Le nouveau loyer et les dates de l'avis de modification, en quelques secondes.">
+<meta property="og:image" content="https://www.kontrolshop.com/img/og-immobilier.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kontrolshop.com/calcul-hausse-loyer/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1216">
+<link rel="icon" href="/img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css?v=2026-12-09">
+<style>
+:root{--accent:var(--immo)}
+.calc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:start}
+.calc fieldset{border:1px solid var(--ligne);border-radius:var(--rayon);background:var(--carte);padding:20px 22px 22px;margin:0 0 18px}
+.calc legend{font-weight:700;padding:0 .4em}
+.calc legend small{font-weight:400;color:var(--pale)}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc label{display:grid;gap:6px;font-size:.92rem;color:var(--doux)}
+.calc .seul{grid-column:1/-1}
+.note{font-size:.86rem;color:var(--pale);margin:.6em 0 0}
+.note.attention{color:#e9c46a}
+.resultat{position:sticky;top:88px;background:linear-gradient(180deg,color-mix(in srgb,var(--immo) 16%,var(--carte)),var(--carte));border:1px solid color-mix(in srgb,var(--immo) 45%,var(--ligne));border-radius:var(--rayon);padding:24px}
+.resultat .grand{font-size:2.6rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.resultat .hausse{color:var(--doux);margin:.2em 0 1em}
+.resultat table{width:100%;border-collapse:collapse;font-size:.95rem}
+.resultat th,.resultat td{padding:.45em 0;border-bottom:1px solid var(--ligne);text-align:left;font-weight:400}
+.resultat td{text-align:right;white-space:nowrap}
+.resultat tr.somme th,.resultat tr.somme td{font-weight:700;color:var(--texte)}
+.resultat ul{padding-left:1.1em;color:var(--doux);font-size:.88rem;margin:1em 0}
+.avis{background:var(--fond-2);border:1px dashed color-mix(in srgb,var(--immo) 55%,var(--ligne));border-radius:12px;padding:14px 16px;font-size:.9rem;color:var(--doux);margin:0 0 1em}
+.avis b{color:var(--texte);display:block;margin-bottom:.3em}
+.vide{color:var(--pale)}
+.methode{counter-reset:m;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.methode li{background:var(--carte);border:1px solid var(--ligne);border-top:3px solid var(--immo);border-radius:var(--rayon);padding:22px}
+.methode li::before{counter-increment:m;content:counter(m);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--immo);color:#fff;font-weight:700;margin-bottom:.6em}
+.delais{width:100%;border-collapse:collapse;background:var(--carte);border-radius:var(--rayon);overflow:hidden}
+.delais th,.delais td{padding:.8em 1em;border-bottom:1px solid var(--ligne);text-align:left;vertical-align:top}
+.delais thead th{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--pale)}
+@media (max-width:700px){.delais,.delais tbody,.delais tr,.delais td{display:block}.delais thead{display:none}.delais td:first-child{font-weight:700;border-bottom:0;padding-bottom:0}}
+@media (max-width:900px){.calc{grid-template-columns:1fr}.resultat{position:static}.champs{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kontrolshop.com/"},
+   {"@type": "ListItem", "position": 2, "name": "kontrolshop Immobilier", "item": "https://www.kontrolshop.com/immobilier/"},
+   {"@type": "ListItem", "position": 3, "name": "Calcul de la hausse de loyer", "item": "https://www.kontrolshop.com/calcul-hausse-loyer/"}
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculateur de hausse de loyer (méthode du TAL)",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "fr-CA",
+  "url": "https://www.kontrolshop.com/calcul-hausse-loyer/",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"},
+  "description": "Calculateur gratuit de l'augmentation de loyer au Québec selon la méthode du Tribunal administratif du logement en vigueur depuis 2026 : pourcentage de base, taxes, assurances et travaux majeurs.",
+  "publisher": {"@type": "Organization", "name": "kontrolshop", "url": "https://www.kontrolshop.com/"}
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "De combien un propriétaire peut-il augmenter le loyer en 2027 ?",
+    "acceptedAnswer": {"@type": "Answer", "text": "Il n'y a pas de plafond fixe au Québec : le propriétaire propose une hausse dans son avis de modification. Si le locataire refuse, le TAL fixe le loyer selon sa méthode : le pourcentage de base, plus la part de la hausse des taxes et des assurances qui dépasse ce pourcentage, plus une part des travaux majeurs. Le pourcentage de base était de 3,1 % en 2026 ; celui de 2027 est publié par le TAL vers la mi-janvier 2027."}
+   },
+   {
+    "@type": "Question",
+    "name": "Quand faut-il envoyer l'avis de modification du bail ?",
+    "acceptedAnswer": {"@type": "Answer", "text": "Pour un bail de 12 mois ou plus, de 3 à 6 mois avant la fin du bail : entre le 1er janvier et le 31 mars pour un bail qui finit le 30 juin. Pour un bail de moins de 12 mois, de 1 à 2 mois avant la fin. Pour un bail à durée indéterminée, de 1 à 2 mois avant la modification."}
+   },
+   {
+    "@type": "Question",
+    "name": "Que se passe-t-il si le locataire refuse la hausse ?",
+    "acceptedAnswer": {"@type": "Answer", "text": "Le locataire a un mois après avoir reçu l'avis pour répondre ; sans réponse, il est réputé accepter. S'il refuse, il peut rester dans le logement et le propriétaire a un mois après le refus pour demander au TAL de fixer le loyer. Sans cette demande, le bail est reconduit aux mêmes conditions."}
+   },
+   {
+    "@type": "Question",
+    "name": "Comment les taxes et les assurances comptent-elles dans le calcul ?",
+    "acceptedAnswer": {"@type": "Answer", "text": "Seule la part de leur hausse qui dépasse le pourcentage de base compte. Ce montant annuel de l'immeuble est réparti entre les logements selon leur loyer, puis divisé par 12 pour obtenir la hausse par mois."}
+   },
+   {
+    "@type": "Question",
+    "name": "Et les travaux majeurs ?",
+    "acceptedAnswer": {"@type": "Answer", "text": "Les dépenses d'immobilisation, aides et subventions déduites, ajoutent chaque année un pourcentage de la dépense (5 % dans ce calculateur ; vérifiez le taux de l'année dans le tableau du TAL), divisé par 12. Les travaux de l'immeuble sont répartis selon le loyer du logement ; ceux d'un seul logement comptent en entier pour lui."}
+   },
+   {
+    "@type": "Question",
+    "name": "Ce calcul est-il officiel ?",
+    "acceptedAnswer": {"@type": "Answer", "text": "Non, c'est une estimation qui suit la méthode publiée. Seul le TAL fixe le loyer quand le locataire refuse la hausse, et ses propres outils font foi. Le calcul se fait dans votre navigateur : rien n'est envoyé ni conservé."}
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="/" aria-label="kontrolshop — accueil"><img src="/img/logo.svg" alt="kontrolshop" width="811" height="244"></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="/immobilier/">Immobilier</a>
+      <a href="/prix/">Prix</a>
+      <a href="#questions">Questions</a>
+      <a class="langue" href="/en/rent-increase-calculator/" hreflang="en-CA" lang="en-CA" aria-label="English version">EN</a>
+      <a class="btn btn-contour btn-connexion" href="https://template-production-da86.up.railway.app/login">Connexion</a>
+      <a class="btn btn-plein" href="/?secteur=immobilier#contact"><span class="long">Demander une démo</span><span class="court">Démo</span></a>
+    </nav>
+  </div>
+</header>
+<main>
+<section style="padding-bottom:40px">
+  <div class="conteneur">
+    <nav class="fil" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/immobilier/">kontrolshop Immobilier</a> › Calcul de la hausse de loyer</nav>
+    <span class="surtitre">Outil gratuit · Méthode du TAL depuis 2026</span>
+    <h1>Calcul de la hausse de loyer au Québec</h1>
+    <p class="intro">Entrez le loyer actuel et, si vous les avez, les taxes, les assurances et les travaux majeurs de l'immeuble. Vous obtenez le nouveau loyer selon la méthode du Tribunal administratif du logement (TAL) et les dates pour envoyer l'avis de modification du bail. Rien n'est envoyé : le calcul se fait dans votre navigateur.</p>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="conteneur calc">
+    <form id="calculateur" novalidate>
+      <fieldset>
+        <legend>Le logement</legend>
+        <div class="champs">
+          <label>Loyer mensuel actuel ($)<input id="loyer" inputmode="decimal" value="1200" autocomplete="off"></label>
+          <label>Total des loyers mensuels de l'immeuble ($)<input id="total-loyers" inputmode="decimal" placeholder="Laisser vide si un seul logement" autocomplete="off"></label>
+          <label>Année du pourcentage de base
+            <select id="annee-taux">
+              <option value="2026">2026</option>
+              <option value="2027" selected>2027</option>
+            </select>
+          </label>
+          <label>Pourcentage de base (%)<input id="taux" inputmode="decimal" value="3,1" autocomplete="off"></label>
+        </div>
+        <p class="note" id="note-taux"></p>
+      </fieldset>
+      <fieldset>
+        <legend>Taxes et assurances de l'immeuble <small>— facultatif, montants annuels</small></legend>
+        <div class="champs">
+          <label>Taxes municipales et scolaires, année précédente ($)<input id="taxes-avant" inputmode="decimal" autocomplete="off"></label>
+          <label>Taxes municipales et scolaires, cette année ($)<input id="taxes-apres" inputmode="decimal" autocomplete="off"></label>
+          <label>Assurances, année précédente ($)<input id="ass-avant" inputmode="decimal" autocomplete="off"></label>
+          <label>Assurances, cette année ($)<input id="ass-apres" inputmode="decimal" autocomplete="off"></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Travaux majeurs <small>— facultatif</small></legend>
+        <div class="champs">
+          <label>Travaux de l'immeuble ($)<input id="trav-imm" inputmode="decimal" placeholder="Toiture, fenêtres, balcons…" autocomplete="off"></label>
+          <label>Aides et subventions reçues ($)<input id="aide-imm" inputmode="decimal" autocomplete="off"></label>
+          <label>Travaux de ce logement seulement ($)<input id="trav-log" inputmode="decimal" placeholder="Cuisine, salle de bain…" autocomplete="off"></label>
+          <label>Aides et subventions reçues ($)<input id="aide-log" inputmode="decimal" autocomplete="off"></label>
+          <label>Taux des travaux majeurs (% par année)<input id="taux-immo" inputmode="decimal" value="5" autocomplete="off"></label>
+        </div>
+        <p class="note">Le taux de l'année est donné dans le <a href="https://www.tal.gouv.qc.ca/fr/reconduction-du-bail-et-fixation-de-loyer/pourcentages-applicables-aux-criteres-de-fixation-de-loyer" rel="noopener" target="_blank">tableau des pourcentages du TAL</a>.</p>
+      </fieldset>
+      <fieldset>
+        <legend>Dates de l'avis</legend>
+        <div class="champs">
+          <label>Durée du bail
+            <select id="duree">
+              <option value="12" selected>12 mois ou plus</option>
+              <option value="moins">Moins de 12 mois</option>
+              <option value="indet">Durée indéterminée</option>
+            </select>
+          </label>
+          <label>La hausse prend effet le<input id="date-effet" type="date" value="2027-07-01"></label>
+        </div>
+        <p class="note">Le lendemain de la fin du bail (le 1er juillet pour un bail qui finit le 30 juin) ; pour un bail à durée indéterminée, la date de la modification.</p>
+      </fieldset>
+    </form>
+    <aside class="resultat" aria-live="polite">
+      <span class="surtitre">Nouveau loyer estimé</span>
+      <div id="resultat" hidden>
+        <div class="grand" id="nouveau-loyer"></div>
+        <p class="hausse" id="hausse"></p>
+        <table><tbody id="detail"></tbody></table>
+        <ul id="notes"></ul>
+        <p class="avis" id="avis" hidden></p>
+        <button type="button" class="btn btn-contour" id="copier">Copier le résumé</button>
+      </div>
+      <noscript><p class="vide">Le calculateur demande JavaScript.</p></noscript>
+      <p class="note">Estimation selon la méthode publiée par le TAL. Seul le TAL fixe le loyer quand le locataire refuse la hausse.</p>
+    </aside>
+  </div>
+</section>
+<section class="forts">
+  <div class="conteneur">
+    <span class="surtitre">La méthode</span>
+    <h2>Comment le TAL calcule la hausse depuis 2026.</h2>
+    <p class="intro">Pour les avis de modification donnés depuis le 1er janvier 2026, le TAL ne se fonde plus sur toutes les dépenses de l'immeuble. Il additionne quatre parts.</p>
+    <ol class="methode">
+      <li><h3>Le pourcentage de base</h3><p>Publié chaque janvier d'après l'inflation au Québec (moyenne sur trois ans de l'indice des prix à la consommation), appliqué au loyer actuel. Il était de 3,1 % en 2026.</p></li>
+      <li><h3>Les taxes</h3><p>Taxes municipales et scolaires de l'immeuble : seule la part de leur hausse qui dépasse le pourcentage de base compte, répartie selon le loyer du logement, divisée par 12.</p></li>
+      <li><h3>Les assurances</h3><p>Même règle que les taxes : la part de la hausse de la prime au-delà du pourcentage de base, au prorata du logement, divisée par 12.</p></li>
+      <li><h3>Les travaux majeurs</h3><p>Dépenses d'immobilisation, aides déduites : un pourcentage de la dépense par année (5 % ici), divisé par 12. Ceux d'un seul logement comptent en entier pour lui.</p></li>
+    </ol>
+  </div>
+</section>
+<section>
+  <div class="conteneur">
+    <span class="surtitre">Les délais</span>
+    <h2>Quand envoyer l'avis de modification.</h2>
+    <table class="delais">
+      <thead><tr><th>Bail</th><th>Avis du propriétaire</th><th>Ensuite</th></tr></thead>
+      <tbody>
+        <tr><td>12 mois ou plus</td><td>De 3 à 6 mois avant la fin du bail — entre le 1er janvier et le 31 mars pour un bail qui finit le 30 juin</td><td rowspan="3">Le locataire a un mois pour répondre ; sans réponse, il est réputé accepter. S'il refuse, le propriétaire a un mois pour s'adresser au TAL, sinon le bail est reconduit aux mêmes conditions.</td></tr>
+        <tr><td>Moins de 12 mois</td><td>De 1 à 2 mois avant la fin du bail</td></tr>
+        <tr><td>Durée indéterminée</td><td>De 1 à 2 mois avant la modification</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="forts">
+  <div class="conteneur cas">
+    <div>
+      <span class="surtitre">Plusieurs logements ?</span>
+      <h2>kontrolshop fait ce calcul pour tous vos baux.</h2>
+    </div>
+    <div class="exemple"><strong>kontrolshop Immobilier</strong>Le calcul par immeuble avec vos taxes, vos assurances et vos travaux, le nouveau loyer suggéré à chaque bail, les avis de modification préparés en lot, envoyés par courriel ou signés en ligne, puis les réponses suivies et les délais du TAL surveillés. <a href="/immobilier/">Voir kontrolshop Immobilier</a>.</div>
+  </div>
+</section>
+<section class="faq" id="questions" style="background:none">
+  <div class="conteneur">
+    <span class="surtitre">Questions fréquentes</span>
+    <h2>Bon à savoir.</h2>
+    <details>
+      <summary>De combien un propriétaire peut-il augmenter le loyer en 2027 ?</summary>
+      <p>Il n'y a pas de plafond fixe au Québec : le propriétaire propose une hausse dans son avis de modification. Si le locataire refuse, le TAL fixe le loyer selon sa méthode : le pourcentage de base, plus la part de la hausse des taxes et des assurances qui dépasse ce pourcentage, plus une part des travaux majeurs. Le pourcentage de base était de 3,1 % en 2026 ; celui de 2027 est publié par le TAL vers la mi-janvier 2027.</p>
+    </details>
+    <details>
+      <summary>Quand faut-il envoyer l'avis de modification du bail ?</summary>
+      <p>Pour un bail de 12 mois ou plus, de 3 à 6 mois avant la fin du bail : entre le 1er janvier et le 31 mars pour un bail qui finit le 30 juin. Pour un bail de moins de 12 mois, de 1 à 2 mois avant la fin. Pour un bail à durée indéterminée, de 1 à 2 mois avant la modification.</p>
+    </details>
+    <details>
+      <summary>Que se passe-t-il si le locataire refuse la hausse ?</summary>
+      <p>Le locataire a un mois après avoir reçu l'avis pour répondre ; sans réponse, il est réputé accepter. S'il refuse, il peut rester dans le logement et le propriétaire a un mois après le refus pour demander au TAL de fixer le loyer. Sans cette demande, le bail est reconduit aux mêmes conditions.</p>
+    </details>
+    <details>
+      <summary>Comment les taxes et les assurances comptent-elles dans le calcul ?</summary>
+      <p>Seule la part de leur hausse qui dépasse le pourcentage de base compte. Ce montant annuel de l'immeuble est réparti entre les logements selon leur loyer, puis divisé par 12 pour obtenir la hausse par mois.</p>
+    </details>
+    <details>
+      <summary>Et les travaux majeurs ?</summary>
+      <p>Les dépenses d'immobilisation, aides et subventions déduites, ajoutent chaque année un pourcentage de la dépense (5 % dans ce calculateur ; vérifiez le taux de l'année dans le tableau du TAL), divisé par 12. Les travaux de l'immeuble sont répartis selon le loyer du logement ; ceux d'un seul logement comptent en entier pour lui.</p>
+    </details>
+    <details>
+      <summary>Ce calcul est-il officiel ?</summary>
+      <p>Non, c'est une estimation qui suit la méthode publiée. Seul le TAL fixe le loyer quand le locataire refuse la hausse, et ses propres outils font foi. Le calcul se fait dans votre navigateur : rien n'est envoyé ni conservé.</p>
+    </details>
+  </div>
+</section>
+<section class="appel forts">
+  <div class="conteneur">
+    <h2>La saison des baux, sans stress.</h2>
+    <p class="intro">Une démonstration gratuite de kontrolshop Immobilier, avec un parc d'exemple.</p>
+    <a class="btn btn-plein" href="/?secteur=immobilier#contact">Demander une démo</a>
+    <div class="autres">
+      <a href="/immobilier/" style="--c:var(--immo)"><span><b>kontrolshop Immobilier</b><small>Pour les propriétaires d'immeubles à revenus</small></span></a>
+      <a href="/copropriete/" style="--c:var(--copro)"><span><b>kontrolshop Copropriété</b><small>Pour les syndicats et leurs gestionnaires</small></span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied">
+  <div class="conteneur">
+    <img src="/img/logo.svg" alt="kontrolshop" width="811" height="244">
+    <span>Tout est sous kontrol. · © <span id="annee">2026</span> kontrolshop · <a href="/prix/">Prix</a> · <a href="/comparaison/">Comparaison</a> · <a href="https://template-production-da86.up.railway.app/login">Connexion clients</a> · <a href="/en/rent-increase-calculator/" hreflang="en-CA" lang="en-CA">English</a></span>
+  </div>
+</footer>
+<script>document.getElementById("annee").textContent = new Date().getFullYear();</script>
+<script src="/js/calcul-hausse-loyer.js?v=2026-12-20"></script>
+</body>
+</html>
