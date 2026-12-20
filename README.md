@@ -12,6 +12,8 @@ garage-moto/ centre-de-pneus/   pages de créneau de kontrolshop Garage (référ
                générées une fois puis modifiées à la main comme les autres
 carnet-entretien-loi-16/  guide du carnet d'entretien de la Loi 16 (copropriété), compte à
                rebours jusqu'au 15 août 2028 ; revérifier les règles avant de le modifier
+tracabilite-bovins/  guide de la traçabilité des bovins (boucles ATQ, Attestra) et du registre
+               de kontrolshop Ferme ; revérifier les règles avant de le modifier
 calcul-hausse-loyer/  calculateur gratuit de hausse de loyer (méthode du TAL) — script commun
                js/calcul-hausse-loyer.js ; ajouter chaque janvier le pourcentage publié
                par le TAL dans POURCENTAGES (et dans l'appli, POURCENTAGES_BASE_TAL)
@@ -92,6 +94,7 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
   | `/calcul-hausse-loyer/` | `/en/rent-increase-calculator/` |
   | `/garage-moto/` | `/en/motorcycle-shop/` |
   | `/carnet-entretien-loi-16/` | `/en/condo-maintenance-log/` |
+  | `/tracabilite-bovins/` | `/en/cattle-traceability/` |
   | `/centre-de-pneus/` | `/en/tire-shop/` |
 
   Les deux versions se pointent l'une l'autre : balises
