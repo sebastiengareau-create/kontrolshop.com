@@ -8,6 +8,8 @@ un peu de JavaScript, sans dépendance ni compilation). À part de l'appli
 index.html     page d'accueil (onglets des déclinaisons, formulaire de démo)
 garage/ ferme/ copropriete/ immobilier/ vr/   une page par déclinaison (référencement)
 prix/          prix de chaque déclinaison, options, mise en route offerte
+garage-moto/ centre-de-pneus/   pages de créneau de kontrolshop Garage (référencement),
+               générées une fois puis modifiées à la main comme les autres
 calcul-hausse-loyer/  calculateur gratuit de hausse de loyer (méthode du TAL) — script commun
                js/calcul-hausse-loyer.js ; ajouter chaque janvier le pourcentage publié
                par le TAL dans POURCENTAGES (et dans l'appli, POURCENTAGES_BASE_TAL)
@@ -86,6 +88,8 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
   | `/prix/` | `/en/pricing/` |
   | `/comparaison/` | `/en/comparison/` |
   | `/calcul-hausse-loyer/` | `/en/rent-increase-calculator/` |
+  | `/garage-moto/` | `/en/motorcycle-shop/` |
+  | `/centre-de-pneus/` | `/en/tire-shop/` |
 
   Les deux versions se pointent l'une l'autre : balises
   `<link rel="alternate" hreflang=…>` dans `<head>`, bouton **EN / FR** de
