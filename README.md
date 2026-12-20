@@ -10,6 +10,8 @@ garage/ ferme/ copropriete/ immobilier/ vr/   une page par déclinaison (référ
 prix/          prix de chaque déclinaison, options, mise en route offerte
 garage-moto/ centre-de-pneus/   pages de créneau de kontrolshop Garage (référencement),
                générées une fois puis modifiées à la main comme les autres
+carnet-entretien-loi-16/  guide du carnet d'entretien de la Loi 16 (copropriété), compte à
+               rebours jusqu'au 15 août 2028 ; revérifier les règles avant de le modifier
 calcul-hausse-loyer/  calculateur gratuit de hausse de loyer (méthode du TAL) — script commun
                js/calcul-hausse-loyer.js ; ajouter chaque janvier le pourcentage publié
                par le TAL dans POURCENTAGES (et dans l'appli, POURCENTAGES_BASE_TAL)
@@ -89,6 +91,7 @@ Ouvrir `index.html` dans le navigateur, tout simplement.
   | `/comparaison/` | `/en/comparison/` |
   | `/calcul-hausse-loyer/` | `/en/rent-increase-calculator/` |
   | `/garage-moto/` | `/en/motorcycle-shop/` |
+  | `/carnet-entretien-loi-16/` | `/en/condo-maintenance-log/` |
   | `/centre-de-pneus/` | `/en/tire-shop/` |
 
   Les deux versions se pointent l'une l'autre : balises
