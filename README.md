@@ -22,6 +22,9 @@ comparaison/   kontrolshop face à Gem-car, Sage 50 et Odoo (coût sur 3 ans, fo
                CondoAide et Kohabit (vérifiés sur leurs sites le 9 décembre 2026)
 en/            version anglaise : même structure, adresses en anglais (voir plus bas)
 styles.css     style commun à toutes les pages
+videos/        vidéos de présentation d'une minute (MP4 1080p) et leur image d'aperçu,
+               section « Vidéo » (#video) des pages Immobilier et Copropriété ;
+               nouvelle version : nouveau nom de fichier (cache de 30 jours)
 img/           logos métal des déclinaisons (WebP), logo, icônes
 robots.txt, sitemap.xml
 404.html       page « introuvable » (ErrorDocument dans .htaccess), noindex
